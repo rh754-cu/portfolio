@@ -5,6 +5,6 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Through Cornell Design Build Fly and an independent summer UAV project, I’ve gained experience taking aircraft concepts from analysis and design through fabrication and testing.
+
+I'm seeking a Summer 2027 internship where I can apply my interest and skills.
