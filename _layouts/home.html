@@ -14,8 +14,14 @@ layout: default
       <a href="{{ "/cv/" | relative_url }}">Read my CV</a>
     </p>
   </div>
-  <img class="hero-portrait" src="{{ "/assets/images/profile-pic.png" | relative_url }}"
-       alt="Portrait of {{ site.name }}">
+  <div class="hero-profile">
+    <img class="hero-portrait" src="{{ "/assets/images/profile-pic.png" | relative_url }}"
+         alt="Portrait of {{ site.name }}">
+    <p class="hero-links hero-contact">
+      <a href="mailto:romanhokanson@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/Roman-Hokanson">LinkedIn</a>
+    </p>
+  </div>
 </div>
 
 {% if site.projects.size > 0 %}
