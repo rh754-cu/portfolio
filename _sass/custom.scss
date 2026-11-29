@@ -384,6 +384,69 @@ main {
   margin-bottom: $s-5;
 }
 
+.project-figure {
+  margin: 0 0 $s-4;
+  text-align: center;
+}
+
+.project-figure-images {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: $s-2;
+  align-items: center;
+}
+
+.project-figure-images img {
+  display: block;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.project-figure-design-pair img:last-child {
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.project-figure figcaption {
+  margin-top: $s-2;
+  font-size: .875rem;
+  color: $muted;
+}
+
+.project-bom {
+  margin-bottom: $s-4;
+  border-block: 1px solid $line;
+}
+
+.project-bom summary {
+  padding: $s-2 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.project-bom-scroll { overflow-x: auto; }
+
+.project-bom table {
+  min-width: 38rem;
+  margin-bottom: $s-2;
+}
+
+.project-bom tr > :nth-child(n+4) {
+  width: 1%;
+  padding-inline-start: $s-2;
+  text-align: right;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  font-variant-numeric: tabular-nums;
+}
+
+.project .project-equation-intro { margin-bottom: 0; }
+
+.project math[display="block"] {
+  margin: $s-1 auto $s-3;
+}
+
 .back-link {
   display: inline-block;
   margin-top: $s-5;

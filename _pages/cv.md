@@ -3,8 +3,7 @@ layout: cv
 title: CV
 permalink: /cv/
 ---
-# Curriculum Vitae
-
+# Roman Hokanson
 [Email](mailto:romanhokanson@gmail.com) · [LinkedIn](https://www.linkedin.com/in/Roman-Hokanson) · [Download resume]({{ "/assets/CV.pdf" | relative_url }})
 
 ## Education
@@ -22,9 +21,11 @@ permalink: /cv/
 - Lead design, analysis, and optimization of wingtip devices for Cornell's 2027 AIAA Design/Build/Fly aircraft; collaborate with teammates to assess effects on trim, control authority, stability, and stall behavior.
 - Conducted a trade study comparing baseline wingtip, winglet, and endplate concepts using Flow5 potential-flow simulations and ANSYS Fluent computational fluid dynamics (CFD) to assess feasibility and aerodynamic performance.
 - Built a gradient-ascent lift-to-drag optimizer for parameterized endplate geometries under manufacturing and strength constraints; developed a GUI to refine designs using engineering judgment when predicted performance differences fell within CFD mesh sensitivity.
-- Automated ANSYS Fluent evaluations of 1,000+ candidate geometries, then manufactured and flight-tested an endplate design simulated to increase lift-to-drag ratio by 4.3%.
+- Automated ANSYS Fluent evaluations of 1,000+ candidate geometries, then manufactured and flight-tested an endplate design simulated to increase net wing lift by 11.4%.
 - Estimated the sensitivity of viscous drag to basswood endplate roughness using skin-friction correlations and exposed wetted area, reducing the need for long-runtime rough-wall CFD runs.
 - Automated Fluent pressure-contour and velocity-pathline analysis; verified lift and drag predictions against published benchmarks and through a mesh sensitivity study.
+
+[Endplate Optimization and Integration]({{ "/projects/2026-endplate-optimization/" | relative_url }})
 
 <h3 style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span>Cityscape Engineering</span><span style="margin-left:auto;">Port Washington, NY</span></h3>
 <div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>Civil Engineering Intern | AutoCAD</em></span><span style="margin-left:auto;">Mar 2025 – Jun 2025</span></div>
@@ -34,7 +35,10 @@ permalink: /cv/
 
 ---
 
-## Projects
+<div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;">
+  <h2>Projects</h2>
+  <a href="{{ '/projects/' | relative_url }}">View projects</a>
+</div>
 
 ### Autonomous Fixed-Wing UAV | Independent Project
 <div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>Fusion 360, Flow5, 3D printing</em></span><span style="margin-left:auto;">May 2026 – Aug 2026</span></div>
@@ -45,7 +49,7 @@ permalink: /cv/
 - Designed and 3D-printed seven custom components in Fusion 360, manufactured and assembled the airframe, and soldered electrical connections.
 - Integrated and configured the flight controller; selected, configured, and tested separate FPV video and ExpressLRS control links.
 
-[View projects]({{ "/projects/" | relative_url }})
+[View UAV project]({{ "/projects/2026-autonomous-fixed-wing-uav/" | relative_url }})
 
 ---
 

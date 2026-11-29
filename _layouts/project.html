@@ -4,18 +4,24 @@ layout: default
 
 {% assign year = page.path | split: "/" | last | slice: 0, 4 %}
 {% assign yearnum = year | plus: 0 %}
+{%- assign display_date = page.project_date | default: "" -%}
+{%- if display_date == "" and yearnum > 1900 -%}
+  {%- assign display_date = year -%}
+{%- endif -%}
 
 <article class="project">
   <p class="card-meta">
-    {%- if yearnum > 1900 %}{{ year }}{% endif -%}
-    {%- if page.technologies %}{% if yearnum > 1900 %} &middot; {% endif %}{{ page.technologies | join: ", " }}{% endif -%}
+    {%- if display_date != "" %}{{ display_date | escape }}{% endif -%}
+    {%- if page.technologies %}{% if display_date != "" %} &middot; {% endif %}{{ page.technologies | join: ", " }}{% endif -%}
   </p>
 
   <h1>{{ page.title }}</h1>
 
   {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
 
-  <img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}">
+  {% if page.show_hero != false %}
+    <img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}">
+  {% endif %}
 
   {{ content }}
 
