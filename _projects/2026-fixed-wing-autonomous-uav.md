@@ -6,7 +6,9 @@ description: Independent Project
 technologies:
   - Fusion 360
   - Flow5
-  - 3D Printing
+  - 3D-Printing
+  - Avionics
+  
 featured: false
 image: /assets/images/uav/UAV_1.jpg
 imagealt: Completed twin-boom fixed-wing UAV

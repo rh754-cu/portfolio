@@ -423,6 +423,35 @@ main {
   object-position: center 30%;
 }
 
+.rebuild-tail,
+.rebuild-wing {
+  float: right;
+  margin: 0 0 $s-3 $s-4;
+}
+
+.rebuild-tail { width: 34%; }
+.rebuild-wing {
+  clear: right;
+  width: 25%;
+}
+
+.rebuild-clear { clear: both; }
+
+.rebuild-electronics-pair {
+  display: grid;
+  grid-template-columns: 0.75fr 0.701493fr;
+  align-items: start;
+  gap: $s-2;
+}
+
+@media (max-width: 576px) {
+  .rebuild-tail, .rebuild-wing {
+    float: none;
+    width: 100%;
+    margin: 0 0 $s-3;
+  }
+}
+
 .project-figure figcaption {
   margin-top: $s-2;
   font-size: .875rem;

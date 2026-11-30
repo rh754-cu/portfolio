@@ -9,7 +9,7 @@ technologies:
   - SolidWorks
   - Laser Cutting
 featured: false
-image: /assets/images/Endplate_3.1.png
+image: /assets/images/Endplate%20optimization/Endplate_3.1.png
 imagealt: ANSYS Fluent streamlines at the wingtip with the final endplate
 show_hero: false
 ---
@@ -34,7 +34,7 @@ I also experimented with Flow5 before selecting ANSYS Fluent for the optimizatio
 
 <figure class="project-figure">
   <div class="project-figure-images">
-    <img src="{{ "/assets/images/Endplate_1.png" | relative_url }}" alt="Endplate geometry from the optimization run before the roughness correction" loading="lazy">
+    <img src="{{ "/assets/images/Endplate%20optimization/Endplate_1.png" | relative_url }}" alt="Endplate geometry from the optimization run before the roughness correction" loading="lazy">
   </div>
   <figcaption><em>Pre-roughness-increment run, produced near-final baseline/seed geometry</em></figcaption>
 </figure>
@@ -61,8 +61,8 @@ The large <i>k</i><sub>s</sub> adding additional penalty on area I deemed accept
 
 <figure class="project-figure">
   <div class="project-figure-images project-figure-design-pair">
-    <img src="{{ "/assets/images/Endplate_2.png" | relative_url }}" alt="Final endplate geometry and simulated lift and drag coefficients" loading="lazy">
-    <img src="{{ "/assets/images/Endplate_2.1.jpg" | relative_url }}" alt="Basswood endplate attached to the wing while the epoxy sets" loading="lazy">
+    <img src="{{ "/assets/images/Endplate%20optimization/Endplate_2.png" | relative_url }}" alt="Final endplate geometry and simulated lift and drag coefficients" loading="lazy">
+    <img src="{{ "/assets/images/Endplate%20optimization/Endplate_2.1.jpg" | relative_url }}" alt="Basswood endplate attached to the wing while the epoxy sets" loading="lazy">
   </div>
   <figcaption><em>Final Design - Design Iteration 1 (epoxy still setting)</em></figcaption>
 </figure>
@@ -75,8 +75,8 @@ I brought the selected geometry into SolidWorks and created the final profile us
 
 <figure class="project-figure">
   <div class="project-figure-images">
-    <img src="{{ "/assets/images/Endplate_3.png" | relative_url }}" alt="ANSYS Fluent streamlines at the wingtip without an endplate" loading="lazy">
-    <img src="{{ "/assets/images/Endplate_3.1.png" | relative_url }}" alt="ANSYS Fluent streamlines at the wingtip with the final endplate" loading="lazy">
+    <img src="{{ "/assets/images/Endplate%20optimization/Endplate_3.png" | relative_url }}" alt="ANSYS Fluent streamlines at the wingtip without an endplate" loading="lazy">
+    <img src="{{ "/assets/images/Endplate%20optimization/Endplate_3.1.png" | relative_url }}" alt="ANSYS Fluent streamlines at the wingtip with the final endplate" loading="lazy">
   </div>
   <figcaption><em>Simulated wingtip vortices without and with endplate</em></figcaption>
 </figure>
