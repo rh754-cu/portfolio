@@ -18,6 +18,6 @@ Use project_date from front matter, or fall back to the year in the filename.
   {%- if p.description %}<p class="card-desc">{{ p.description }}</p>{% endif -%}
   <p class="card-meta">
     {%- if display_date != "" %}<strong>{{ display_date | escape }}</strong>{% endif -%}
-    {%- if p.technologies %}{% if display_date != "" %} &middot; {% endif %}{{ p.technologies | join: ", " }}{% endif -%}
+    {%- if p.technologies %}{% if display_date != "" %}<br>{% endif %}{{ p.technologies | join: ", " }}{% endif -%}
   </p>
 </a>

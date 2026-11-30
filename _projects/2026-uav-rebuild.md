@@ -2,7 +2,8 @@
 layout: project
 title: UAV Rebuild with GPS-Denied Navigation
 description: Ongoing Independent Project
-project_date: Nov 2026 - Present
+sort_date: 2026-11-01
+project_date: "Nov 2026 - Present"
 technologies:
   - Solidworks
   - Flow5
@@ -14,6 +15,8 @@ image: /assets/images/uav-rebuild/thumbnail-fixed.jpg
 imagealt: Rebuilt fixed-wing UAV
 show_hero: false
 ---
+
+[View original UAV project]({{ "/projects/2026-fixed-wing-autonomous-uav/" | relative_url }})
 
 <figure class="project-figure">
   <div class="project-figure-images">

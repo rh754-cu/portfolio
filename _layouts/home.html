@@ -10,7 +10,7 @@ layout: default
     <h1>{{ site.name }}</h1>
     <p class="lede">{{ site.description }}</p>
     <p class="hero-links">
-      <a href="{{ "/projects/" | relative_url }}">See my work</a>
+      <a href="{{ "/projects/" | relative_url }}">See my projects</a>
       <a href="{{ "/cv/" | relative_url }}">Read my CV</a>
     </p>
   </div>
@@ -18,8 +18,8 @@ layout: default
     <img class="hero-portrait" src="{{ "/assets/images/profile-pic.png" | relative_url }}"
          alt="Portrait of {{ site.name }}">
     <p class="hero-links hero-contact">
-      <a href="mailto:romanhokanson@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/Roman-Hokanson">LinkedIn</a>
+      <a href="mailto:romanhokanson@gmail.com">romanhokanson@gmail.com</a>
+      <a class="linkedin-link" href="https://www.linkedin.com/in/Roman-Hokanson"><img src="{{ "/assets/images/linkedin-logo.png" | relative_url }}" alt="" class="linkedin-icon"><span>LinkedIn</span></a>
     </p>
   </div>
 </div>
@@ -36,7 +36,7 @@ layout: default
       project can land in both lists and be shown twice. `where_exp` takes one
       comparison and no `and`/`or`, which is why this is two filters.
     {%- endcomment -%}
-    {% assign newest = site.projects | reverse %}
+    {% assign newest = site.projects | sort: "sort_date" | reverse %}
     {% assign featured = newest | where_exp: "p", "p.featured == true" %}
     {% assign rest = newest | where_exp: "p", "p.featured != true" %}
     {% assign selected = featured | concat: rest | slice: 0, 3 %}

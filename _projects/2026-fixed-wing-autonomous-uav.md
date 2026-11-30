@@ -1,7 +1,8 @@
 ---
 layout: project
 title: Twin Boom Autonomous UAV
-project_date: "May–August 2026"
+sort_date: 2026-05-01
+project_date: "May – August 2026"
 description: Independent Project
 technologies:
   - Fusion 360
@@ -14,6 +15,8 @@ image: /assets/images/uav/UAV_1.jpg
 imagealt: Completed twin-boom fixed-wing UAV
 show_hero: false
 ---
+
+[View UAV rebuild project]({{ "/projects/2026-uav-rebuild/" | relative_url }})
 
 <figure class="project-figure">
   <div class="project-figure-images">

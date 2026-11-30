@@ -2,6 +2,7 @@
 layout: project
 title: Endplate Optimization and Integration
 description: Cornell Design Build Fly
+sort_date: 2026-09-01
 project_date: "Sept – Oct 2026"
 technologies:
   - ANSYS Fluent

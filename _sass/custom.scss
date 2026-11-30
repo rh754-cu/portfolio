@@ -257,15 +257,48 @@ main {
   margin-left: auto;
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
+  align-items: center;
   flex: none;
+  max-width: 100%;
 }
 
 .hero-contact {
   align-self: center;
-  justify-content: center;
-  gap: $s-3;
+  flex-direction: column;
+  align-items: center;
+  gap: $s-1;
   margin-top: $s-2;
+  max-width: 100%;
+}
+
+.hero-contact a {
+  color: #0056b3;
+  overflow-wrap: anywhere;
+  text-align: center;
+  box-shadow: none;
+}
+
+.cv a[href^="https://"],
+.cv a[href^="http://"],
+.cv a[href^="mailto:"] {
+  color: #0056b3;
+}
+
+a.linkedin-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .3em;
+}
+
+a.linkedin-link .linkedin-icon {
+  width: auto;
+  height: 1em;
+  flex: none;
+}
+
+.hero-contact a.linkedin-link {
+  text-decoration: none;
+  box-shadow: none;
 }
 
 .hero-portrait {
@@ -274,7 +307,6 @@ main {
   border-radius: 50%;
   object-fit: cover;
   flex: none;
-  margin-left: auto;
 }
 
 // ---------------------------------------------------------------------------
@@ -313,6 +345,10 @@ main {
   object-position: center;
   border-radius: 4px;
   background: $surface;
+}
+
+.project-card[href$="/2026-endplate-optimization/"] img {
+  object-position: right center;
 }
 
 .project-card .card-title {
@@ -432,7 +468,7 @@ main {
 .rebuild-tail { width: 34%; }
 .rebuild-wing {
   clear: right;
-  width: 25%;
+  width: 34%;
 }
 
 .rebuild-clear { clear: both; }

@@ -8,7 +8,7 @@ layout: default
 
   <!-- One card per file in the _projects folder, newest first. -->
   <div class="project-gallery">
-    {% assign newest = site.projects | reverse %}
+    {% assign newest = site.projects | sort: "sort_date" | reverse %}
     {% for project in newest %}
       {% include project-card.html project=project %}
     {% endfor %}

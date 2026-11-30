@@ -49,7 +49,7 @@ permalink: /cv/
 - Designed and 3D-printed seven custom components in Fusion 360, manufactured and assembled the airframe, and soldered electrical connections.
 - Integrated and configured the flight controller; selected, configured, and tested separate FPV video and ExpressLRS control links.
 
-[View UAV project]({{ "/projects/2026-autonomous-fixed-wing-uav/" | relative_url }})
+[View UAV project]({{ "/projects/2026-fixed-wing-autonomous-uav/" | relative_url }})
 
 ---
 
