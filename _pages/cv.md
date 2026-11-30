@@ -25,8 +25,6 @@ permalink: /cv/
 - Estimated the sensitivity of viscous drag to basswood endplate roughness using skin-friction correlations and exposed wetted area, reducing the need for long-runtime rough-wall CFD runs.
 - Automated Fluent pressure-contour and velocity-pathline analysis; verified lift and drag predictions against published benchmarks and through a mesh sensitivity study.
 
-[Endplate Optimization and Integration]({{ "/projects/2026-endplate-optimization/" | relative_url }})
-
 <h3 style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span>Cityscape Engineering</span><span style="margin-left:auto;">Port Washington, NY</span></h3>
 <div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>Civil Engineering Intern | AutoCAD</em></span><span style="margin-left:auto;">Mar 2025 – Jun 2025</span></div>
 
@@ -40,6 +38,13 @@ permalink: /cv/
   <a href="{{ '/projects/' | relative_url }}">View projects</a>
 </div>
 
+### UAV Rebuild with GPS-Denied Navigation | Ongoing Independent Project
+<div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>SolidWorks, Flow5, 3D Printing, Avionics</em></span><span style="margin-left:auto;">Nov 2026 – Present</span></div>
+
+- Rebuilt and simplified UAV, reusing wing sections and electronics from the original aircraft for use as a test platform.
+- Designed and 3D-printed a new fuselage for a compact avionics layout, integrating the motor, landing gear, and digital camera.
+- Developing a GPS-denied navigation approach using a local AI model on an NVIDIA Jetson Orin to identify geographic features and compare them with preloaded satellite imagery.
+
 ### Autonomous Fixed-Wing UAV | Independent Project
 <div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>Fusion 360, Flow5, 3D printing</em></span><span style="margin-left:auto;">May 2026 – Aug 2026</span></div>
 
@@ -48,8 +53,6 @@ permalink: /cv/
 - Compared cost, weight, and modeled flight performance to select airframe materials and electronic components.
 - Designed and 3D-printed seven custom components in Fusion 360, manufactured and assembled the airframe, and soldered electrical connections.
 - Integrated and configured the flight controller; selected, configured, and tested separate FPV video and ExpressLRS control links.
-
-[View UAV project]({{ "/projects/2026-fixed-wing-autonomous-uav/" | relative_url }})
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Twin Boom Autonomous UAV
+title: Autonomous Fixed-Wing UAV
 sort_date: 2026-05-01
 project_date: "May – August 2026"
 description: Independent Project
