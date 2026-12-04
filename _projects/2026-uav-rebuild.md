@@ -72,4 +72,10 @@ The digital camera connects to the Jetson Orin, which can communicate with the f
 
 ## Next Steps:
 
-Poor weather and high winds prevented me from testing the rebuilt airframe before returning to college at the end of my Thanksgiving break. In the meantime, I plan to develop the navigation software and image-identification model, so I can test the navigation capabilities as well as the aircraft in late December.
+Poor weather and high winds prevented me from testing the rebuilt airframe before returning to college at the end of my Thanksgiving break. In the meantime, I am developing navigation software and image-identification model, so I can test the navigation capabilities as well as the aircraft in late December.
+
+<figure class="project-figure">
+  <div class="project-figure-images">
+    <img src="{{ "/assets/images/uav-rebuild/rebuild-5.png" | relative_url }}" alt="Map showing identified geographic features for GPS-denied navigation" loading="lazy">
+  </div>
+</figure>
