@@ -56,3 +56,56 @@ An automobile air-conditioning system is to be redesigned to use R-1234yf instea
 
 ## Design
 
+### R-1234yf operating pressures
+
+The system is split into high- and low-pressure halves. Using the R-1234yf property tables, the evaporator pressure is
+{: .project-equation-intro}
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mi>e</mi></msub><mo>=</mo><msub><mi>P</mi><mtext>sat</mtext></msub><mo>(</mo><mn>5</mn><mtext> °C</mtext><mo>)</mo><mo>=</mo><mn>3.73</mn><mtext> bar absolute</mtext></math>
+
+and the condenser pressure is
+{: .project-equation-intro}
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>P</mi><mi>c</mi></msub><mo>=</mo><msub><mi>P</mi><mtext>sat</mtext></msub><mo>(</mo><mn>50</mn><mtext> °C</mtext><mo>)</mo><mo>=</mo><mn>13.0</mn><mtext> bar absolute</mtext></math>
+
+For a compressor pressure ratio of 3.49 versus 3.64 for R-134a, a 4.03% reduction.
+
+### Thermodynamic States
+
+At state 1, the R-1234yf tables properties for saturated vapor at 5°C give:
+
+- h₁ = 366.5200 kJ/kg
+- s₁ = 1.5987 kJ/(kg·K)
+- v₁ = 0.0482 m³/kg
+
+At states 3 and 4, h₃ = h<sub>f</sub>:
+{: .project-equation-intro}
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>h</mi><mn>3</mn></msub><mo>=</mo><msub><mi>h</mi><mi>f</mi></msub><mo>(</mo><mn>50</mn><mtext> °C</mtext><mo>)</mo><mo>=</mo><mn>270.</mn><mtext> kJ/kg</mtext></math>
+
+Since the expansion valve is isenthalpic, h₄ = h₃.
+
+At the outlet, the quality of the saturated mixture is given by
+{: .project-equation-intro}
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>h</mi><mn>4</mn></msub><mo>=</mo><msub><mi>h</mi><mi>f</mi></msub><mo>+</mo><msub><mi>x</mi><mn>4</mn></msub><mo>(</mo><msub><mi>h</mi><mi>g</mi></msub><mo>−</mo><msub><mi>h</mi><mi>f</mi></msub><mo>)</mo></math>
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mn>269.85</mn><mo>=</mo><mn>206.51</mn><mo>+</mo><msub><mi>x</mi><mn>4</mn></msub><mo>(</mo><mn>366.52</mn><mo>−</mo><mn>206.51</mn><mo>)</mo><mo>,</mo><mspace width="1em"/><msub><mi>x</mi><mn>4</mn></msub><mo>=</mo><mn>0.396</mn></math>
+
+
+At state 2s for an ideal, isentropic compressor, s₂ₛ = s₁ and the refrigerant is a saturated mixture:
+{: .project-equation-intro}
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>s</mi><mrow><mn>2</mn><mi>s</mi></mrow></msub><mo>=</mo><msub><mi>s</mi><mi>f</mi></msub><mo>+</mo><msub><mi>x</mi><mrow><mn>2</mn><mi>s</mi></mrow></msub><mo>(</mo><msub><mi>s</mi><mi>g</mi></msub><mo>−</mo><msub><mi>s</mi><mi>f</mi></msub><mo>)</mo></math>
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mn>1.5987</mn><mo>=</mo><mn>1.2312</mn><mo>+</mo><msub><mi>x</mi><mrow><mn>2</mn><mi>s</mi></mrow></msub><mo>(</mo><mn>1.6092</mn><mo>−</mo><mn>1.2312</mn><mo>)</mo><mo>,</mo><mspace width="1em"/><msub><mi>x</mi><mrow><mn>2</mn><mi>s</mi></mrow></msub><mo>=</mo><mn>0.972</mn></math>
+
+The isentropic outlet enthalpy is
+{: .project-equation-intro}
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>h</mi><mrow><mn>2</mn><mi>s</mi></mrow></msub><mo>=</mo><msub><mi>h</mi><mi>f</mi></msub><mo>+</mo><msub><mi>x</mi><mrow><mn>2</mn><mi>s</mi></mrow></msub><mo>(</mo><msub><mi>h</mi><mi>g</mi></msub><mo>−</mo><msub><mi>h</mi><mi>f</mi></msub><mo>)</mo><mo>=</mo><mn>389</mn><mtext> kJ/kg</mtext></math>
+
+At state 2, the compressor efficiency gives:
+{: .project-equation-intro}
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>η</mi><mi>c</mi></msub><mo>=</mo><mfrac><mrow><msub><mi>h</mi><mrow><mn>2</mn><mi>s</mi></mrow></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow></mfrac><mo>=</mo><mn>0.75</mn><mspace width="1em"/><mo>→</mo><mspace width="1em"/><msub><mi>h</mi><mn>2</mn></msub><mo>=</mo><mn>396</mn><mtext> kJ/kg</mtext></math>
