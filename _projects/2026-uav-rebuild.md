@@ -2,7 +2,7 @@
 layout: project
 title: UAV Rebuild with GPS-Denied Navigation
 description: Ongoing Independent Project
-sort_date: 2026-11-01
+sort_date: 2026-12-08
 project_date: "Nov 2026 - Present"
 technologies:
   - Solidworks
@@ -10,7 +10,7 @@ technologies:
   - 3D-Printing
   - Avionics
 
-featured: false   # change to true to always show this project on your home page
+featured: true   # change to true to always show this project on your home page
 image: /assets/images/uav-rebuild/thumbnail-fixed.jpg
 imagealt: Rebuilt fixed-wing UAV
 show_hero: false

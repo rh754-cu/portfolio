@@ -10,7 +10,7 @@ technologies:
   - 3D-Printing
   - Avionics
   
-featured: false
+featured: true
 image: /assets/images/uav/UAV_1.jpg
 imagealt: Completed twin-boom fixed-wing UAV
 show_hero: false

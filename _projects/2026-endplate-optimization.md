@@ -9,7 +9,7 @@ technologies:
   - Flow5
   - SolidWorks
   - Laser Cutting
-featured: false
+featured: true
 image: /assets/images/Endplate%20optimization/Endplate_3.1.png
 imagealt: ANSYS Fluent streamlines at the wingtip with the final endplate
 show_hero: false
