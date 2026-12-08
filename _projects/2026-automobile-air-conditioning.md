@@ -84,11 +84,9 @@ For a compressor pressure ratio of 3.49 versus 3.64 for R-134a, a 4.03% reductio
 
 At state 1, the R-1234yf tables properties for saturated vapor at 5 °C give:
 
-| Property | Value | Unit |
-|---|---:|---|
-| h<sub>1</sub> | 366.5200 | kJ/kg |
-| s<sub>1</sub> | 1.5987 | kJ/(kg·K) |
-| v<sub>1</sub> | 0.0482 | m³/kg |
+| <span style="white-space: nowrap;">h<sub>1</sub> (kJ/kg)</span> | <span style="white-space: nowrap;">s<sub>1</sub> (kJ/(kg·K))</span> | <span style="white-space: nowrap;">v<sub>1</sub> (m³/kg)</span> |
+|---:|---:|---:|
+| 366.5200 | 1.5987 | 0.0482 |
 
 At states 3 and 4, h<sub>3</sub> = h<sub>f</sub>:
 {: .project-equation-intro}
@@ -124,6 +122,14 @@ At state 2, the compressor efficiency gives:
 <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>η</mi><mi>c</mi></msub><mo>=</mo><mn>0.75</mn><mo>=</mo><mfrac><mrow><msub><mi>h</mi><mrow><mn>2</mn><mi>s</mi></mrow></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><msub><mi>h</mi><mn>1</mn></msub></mrow></mfrac></math>
 
 <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mn>0.75</mn><mo>=</mo><mfrac><mrow><mn>388.5875</mn><mo>−</mo><mn>366.52</mn></mrow><mrow><msub><mi>h</mi><mn>2</mn></msub><mo>−</mo><mn>366.52</mn></mrow></mfrac><mo>,</mo><mspace width="1em"/><msub><mi>h</mi><mn>2</mn></msub><mo>=</mo><mn>396</mn><mtext> kJ/kg</mtext></math>
+
+| <span style="white-space: nowrap;">State</span> | <span style="white-space: nowrap;">P (bar abs.)</span> | <span style="white-space: nowrap;">T (°C)</span> | <span style="white-space: nowrap;">Phase</span> | <span style="white-space: nowrap;">h (kJ/kg)</span> | <span style="white-space: nowrap;">s (kJ/(kg·K))</span> | <span style="white-space: nowrap;">v (m³/kg)</span> |
+|---|---:|---:|---|---:|---:|---:|
+| 1 | 3.73 | 5 | Saturated vapor | 367 | 1.60 | 0.0482 |
+| 2s | 13.0 | 50 | Saturated mixture<br>x<sub>2s</sub> = 0.972 | 389 | 1.60 | — |
+| 2 | 13.0 | — | Superheated vapor | 396 | — | — |
+| 3 | 13.0 | 50 | Saturated liquid | 270. | — | — |
+| 4 | 3.73 | 5 | Saturated mixture<br>x<sub>4</sub> = 0.396 | 270. | — | — |
 
 ### R-1234yf System Performance
 
@@ -178,7 +184,7 @@ Required compressor displacement, assuming unchanged compressor speed and volume
 
 ## Evaluation
 
-| Quantity | R-134a | R-1234yf | Change |
+| <span style="white-space: nowrap;">Quantity</span> | <span style="white-space: nowrap;">R-134a</span> | <span style="white-space: nowrap;">R-1234yf</span> | <span style="white-space: nowrap;">Change</span> |
 |---|---:|---:|---:|
 | Refrigerant mass flow rate (kg/s) | 0.0503 | 0.0672 | +33.7% |
 | Compressor inlet volumetric flow (m³/h) | 10.2 | 11.7 | +14.5% |
@@ -190,4 +196,4 @@ Required compressor displacement, assuming unchanged compressor speed and volume
 | Condenser pressure (bar) | 13.2 | 13.0 | −1.28% |
 | Evaporator cooling capacity (kW) | 6.50 | 6.50 | 0% |
 
-Changing the refrigerant would likely require significant adjustments to the system components. Using R-1234yf at these conditions means, as shown, a greater mass flow rate is required to achieve the same cooling capacity. Thus, a larger displacement compressor is required, or one with greater rotational speed or efficiency. Furthermore, depending on the expansion valve, it may not be able to accommodate the change in pressure difference and the addition mass flow.
+Changing the refrigerant would likely require significant adjustments to the system components. Using R-1234yf at these conditions means, as shown, a greater mass flow rate is required to achieve the same cooling capacity. Thus, a larger displacement compressor is required, or one with greater rotational speed or volumetric efficiency. Furthermore, depending on the expansion valve, it may require tuning or replacement to accommodate the change in pressure difference and additional mass flow.
