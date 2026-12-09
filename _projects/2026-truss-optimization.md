@@ -210,8 +210,10 @@ I used the updated member weights in iteration 3. The load on both trusses total
 
 <img src="{{ "/assets/images/pedestrian-truss-bridge/convergence-spreadsheet.png" | relative_url }}" style="background: #fff;" loading="lazy">
 
-The 38 members in the two longitudinal trusses have a combined mass of **136.76 kg** and a weight of **1.3416 kN**. This total covers the truss members only.
+The two trusses have a combined mass of **136.76 kg** and a weight of **1.3416 kN**.
 
-Under the combined pedestrian and member loads, D deflects **6.20 mm downward**, within the 25 mm limit. AE governs Euler buckling with a factor of safety of **2.046**. CD governs axial yield with a factor of safety of **6.85**.
+Under the combined pedestrian and member loads, D deflects **6.20 mm downward**, within the 25 mm limit. AE dominates buckling with a factor of safety of **2.046**. CD dominates axial yield with a factor of safety of **6.85**.
 
 <img src="{{ "/assets/images/pedestrian-truss-bridge/thumbnail-scan.jpg" | relative_url }}" loading="lazy">
+
+The lack of a center vertical member was chosen because it would bear no loads. It would, however, limit the tendency of FF to buckle, allowing a lighter FF member, and perhaps a lighter truss overall. I did not size the vertical member as a brace because determining its required material properties would require a separate buckling analysis. The weight, material properties, or attachment of the pedestrian walkway itself were not considered either, neither were the requirements for the pins which hold the members together.
