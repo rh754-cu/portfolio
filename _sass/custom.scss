@@ -351,6 +351,11 @@ a.linkedin-link .linkedin-icon {
   object-position: right center;
 }
 
+.project-card[href$="/2026-pedestrian-truss-bridge/"] img {
+  object-fit: contain;
+  background: #fff;
+}
+
 .project-card .card-title {
   font-size: 1rem;
   letter-spacing: -.01em;
