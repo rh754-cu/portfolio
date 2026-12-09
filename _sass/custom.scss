@@ -532,6 +532,43 @@ a.linkedin-link .linkedin-icon {
   margin: $s-1 auto $s-3;
 }
 
+.joint-analysis {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: $s-4;
+  align-items: center;
+  width: 100%;
+  margin-bottom: $s-5;
+}
+
+.joint-analysis .joint-fbd {
+  margin: 0;
+}
+
+.joint-fbd img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.joint-equations {
+  min-width: 0;
+}
+
+.project .joint-equations math[display="block"] {
+  margin: $s-2 0;
+  text-align: left;
+  overflow-x: auto;
+}
+
+@media (max-width: 760px) {
+  .joint-analysis {
+    grid-template-columns: minmax(0, 1fr);
+    gap: $s-2;
+  }
+}
+
 .back-link {
   display: inline-block;
   margin-top: $s-5;
