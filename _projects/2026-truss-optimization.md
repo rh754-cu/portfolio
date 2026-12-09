@@ -172,7 +172,9 @@ So for each member, a material and section selection could be completed, with A,
 
 Also, the weights of each member would need to be determined, and the loading conditions updated. However, this would result in new member forces, and thus, new material and section requirements.
 
-## Iteration and Excel
+## Optimization with Excel
+
+### Iteration 1
 
 I decided to create an Excel spreadsheet to expedite this process and help me find a more optimal design. I used my derived sequence of equations for quickly finding member loads. These was verified by my hand calculations from earlier. Additionally, the yield stress and Euler buckling equations could be easily output.
 
@@ -184,4 +186,25 @@ This was to facilitate my next step. I prompted Claude Opus 5.5 to write a simpl
 
 I had to make changes, including removing unsuitable materials such as magnesium A231 and A280, which is very expensive and used for machined parts, not bridge beams. The macro also chose unrealistically narrow dimensions for members under small, tensioned loads. After research, I also chose to use the AISC guidance on slenderness ratio (length divided by the square root of I/A), and also rejected candidate members exceeding 300.
 
-Given the material selections, I made an ouput table for the unit load deflection method (virtual work method) to determine the deflection at the center of the truss (where maximum deflection would always occur).
+Given the material selections, I made another ouput table for the unit load deflection method (virtual work method) to determine the deflection at the center of the truss (where maximum deflection would always occur).
+
+The deflection is the sum
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>δ</mi><mtext>max</mtext></msub><mo>=</mo><munder><mo>∑</mo><mi>b</mi></munder><mfrac><mrow><msub><mi>N</mi><mi>b</mi></msub><msub><mi>n</mi><mi>b</mi></msub><msub><mi>L</mi><mi>b</mi></msub></mrow><mrow><msub><mi>E</mi><mi>b</mi></msub><msub><mi>A</mi><mi>b</mi></msub></mrow></mfrac></math>
+
+for each member, where n<sub>b</sub> is each member load where the uniform loading is replaced by a unit load at the point of interest (center pin). This scenario also required deriving the equation 2F<sub>FD</sub>cos(45º) = 1, at joint D.
+
+<img src="{{ "/assets/images/pedestrian-truss-bridge/member-selection-unit-load.png" | relative_url }}" style="background: #fff;" loading="lazy">
+
+The final outputs are, after adding the weight of members to the point loads at A-D, P'<sub>A-D</sub>, which are the inputs for the iteration 2 table.
+
+### Iteration 2
+
+The member-combination macro had to choose a new member EF to safely accomodate the additional internal load given by not treating members as weightless:
+
+<img src="{{ "/assets/images/pedestrian-truss-bridge/iteration-2-spreadsheet.png" | relative_url }}" style="background: #fff;" loading="lazy">
+
+### Convergence
+
+Even with the added weight from a larger, strong EF member, inputting the new Ps returns the same member materials and section combinations, and thus the same truss weight:
+
