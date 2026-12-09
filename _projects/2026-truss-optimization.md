@@ -40,7 +40,7 @@ Design a lightweight pedestrian bridge across a gorge to support pedestrians saf
 - The pedestrian load is uniformly distributed.
 - Loading is transferred symmetrically to the two longitudinal trusses.
 - Truss-member self-weight is included in the final design verification.
-- The structure is rigid and constructed from straight members connected by idealized pin joints.
+- The pin-jointed layout is geometrically stable. Each straight member deforms axially.
 - The bridge is symmetrical about its centerline.
 
 ## Member Force Derivations
@@ -142,7 +142,7 @@ P<sub>A</sub>, P<sub>B</sub>, P<sub>C</sub>, and P<sub>D</sub> denote the downwa
 
 ## Material Requirements
 
-The member materials and cross sections will need to be checked against yield stress, and, for members under compression, buckling.
+I checked each member against yield and each compression member against Euler buckling. N is the magnitude of the axial force in one member.
 
 <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mi>σ</mi><mo>=</mo><mfrac><mi>N</mi><mi>A</mi></mfrac><mspace width="3em"/><msub><mi>N</mi><mtext>cr</mtext></msub><mo>=</mo><mfrac><mrow><msup><mi>π</mi><mn>2</mn></msup><mi>E</mi><mi>I</mi></mrow><msup><mi>L</mi><mn>2</mn></msup></mfrac></math>
 
@@ -155,20 +155,20 @@ With a factor of safety of 2:
 
 | Member | Beam force (kN) | Sense | Length (m) | A·σ<sub>y</sub> min (mm²·MPa) | I<sub>min</sub>·E min (mm⁴·GPa) |
 |---|---:|---|---:|---:|---:|
-| FF | 11.25 | Comp | 2.00 | 22,500 | 9.119E+06 |
+| FF | 11.25 | Comp | 4.00 | 22,500 | 3.648E+07 |
 | EF | 10.00 | Comp | 2.00 | 20,000 | 8.106E+06 |
 | CD | 10.00 | Tens | 2.00 | 20,000 | - |
-| AE | 8.84 | Comp | 1.41 | 17,678 | 3.582E+06 |
-| EC | 5.30 | Tens | 1.41 | 10,607 | - |
+| AE | 8.84 | Comp | 2.83 | 17,678 | 1.432E+07 |
+| EC | 5.30 | Tens | 2.83 | 10,607 | - |
 | AB | 6.25 | Tens | 2.00 | 12,500 | - |
 | BC | 6.25 | Tens | 2.00 | 12,500 | - |
-| FD | 1.77 | Tens | 1.41 | 3,536 | - |
+| FD | 1.77 | Tens | 2.83 | 3,536 | - |
 | CF | 1.25 | Comp | 2.00 | 2,500 | 1.013E+06 |
 | BE | 2.50 | Tens | 2.00 | 5,000 | - |
 
 </div>
 
-So for each member, a material and section selection could be completed, with A, σ<sub>y</sub>, E, I, satisfying these minimum values. Then, a maximum deflection could be determined, to ensure no deflection greater than 25 mm.
+For the first iteration, the member forces above are due to pedestrian loading alone. For each member, a material and section selection could be completed, with A, σ<sub>y</sub>, E, I, satisfying these minimum values. Then, a maximum deflection could be determined, to ensure no deflection greater than 25 mm.
 
 Also, the weights of each member would need to be determined, and the loading conditions updated. However, this would result in new member forces, and thus, new material and section requirements.
 
@@ -176,35 +176,42 @@ Also, the weights of each member would need to be determined, and the loading co
 
 ### Iteration 1
 
-I decided to create an Excel spreadsheet to expedite this process and help me find a more optimal design. I used my derived sequence of equations for quickly finding member loads. These was verified by my hand calculations from earlier. Additionally, the yield stress and Euler buckling equations could be easily output.
+I decided to create an Excel spreadsheet to expedite this process and help me find a more optimal design. I used my derived sequence of equations for quickly finding member loads. These were verified by my hand calculations from earlier. Additionally, the yield stress and Euler buckling equations could be easily output.
 
 <img src="{{ "/assets/images/pedestrian-truss-bridge/initial-excel-spreadsheet.png" | relative_url }}" style="background: #fff;" loading="lazy">
 
-I imported from my textbook property tables for common materials and section shapes to additional tabs, and generated a list of rectangular sections up to 100x100 mm, by increments of 1mm, with their areas and second moments of area for the sections table.
+I imported from my textbook property tables for common materials and section shapes to additional tabs, and generated a list of rectangular sections from 5 × 5 mm to 100 × 100 mm, in 1 mm increments, with their areas and second moments of area for the sections table.
 
 This was to facilitate my next step. I prompted Claude Opus 5.5 to write a simple Excel macro which would solve, for each member, and every combination of listed material and section, the Aσ<sub>y</sub> and EI minimum inequalities (1,449,600 candidates). From valid candidates, the lightest candidate would be chosen per member. It takes about 5 seconds to run. I validated the script's effectiveness by reading it and by checking the inequalities for the results it returned.
 
-I had to make changes, including removing unsuitable materials such as magnesium A231 and A280, which is very expensive and used for machined parts, not bridge beams. The macro also chose unrealistically narrow dimensions for members under small, tensioned loads. After research, I also chose to use the AISC guidance on slenderness ratio (length divided by the square root of I/A), and also rejected candidate members exceeding 300.
+I had to make changes, including removing unsuitable materials such as magnesium AZ31 and AZ80 from the candidate list. The macro also chose unrealistically narrow dimensions for members under small, tensioned loads. I used L/r ≤ 300 as a screening criterion, with r calculated about the weakest principal axis. I used that same axis and the full pin-to-pin length for the Euler check.
 
-Given the material selections, I made another ouput table for the unit load deflection method (virtual work method) to determine the deflection at the center of the truss (where maximum deflection would always occur).
+Given the material selections, I made another output table for the unit load deflection method (virtual work method) to determine the deflection at D. I checked the other joints to verify that D has the largest downward displacement for this loading.
 
 The deflection is the sum
 
 <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>δ</mi><mtext>max</mtext></msub><mo>=</mo><munder><mo>∑</mo><mi>b</mi></munder><mfrac><mrow><msub><mi>N</mi><mi>b</mi></msub><msub><mi>n</mi><mi>b</mi></msub><msub><mi>L</mi><mi>b</mi></msub></mrow><mrow><msub><mi>E</mi><mi>b</mi></msub><msub><mi>A</mi><mi>b</mi></msub></mrow></mfrac></math>
 
-for each member, where n<sub>b</sub> is each member load where the uniform loading is replaced by a unit load at the point of interest (center pin). This scenario also required deriving the equation 2F<sub>FD</sub>cos(45º) = 1, at joint D.
+over the 19 members of one truss. N<sub>b</sub> is the signed service force and n<sub>b</sub> is the signed member force per unit downward load at D on that truss. At joint D, 2n<sub>FD</sub> sin(45°) = 1. FF occurs once in the sum and every other row represents two mirrored members.
 
 <img src="{{ "/assets/images/pedestrian-truss-bridge/member-selection-unit-load.png" | relative_url }}" style="background: #fff;" loading="lazy">
 
-The final outputs are, after adding the weight of members to the point loads at A-D, P'<sub>A-D</sub>, which are the inputs for the iteration 2 table.
+For the next iteration I added member self-weight to the pedestrian loads at the lower panel points. I assigned one quarter of FF’s weight to each C and one half to D. Across both trusses, the seven joint loads sum to 31.3011 kN, including 1.3011 kN of member weight.
 
 ### Iteration 2
 
-The member-combination macro had to choose a new member EF to safely accomodate the additional internal load given by not treating members as weightless:
+Including self-weight changed two selections. EF went from a 2014-T6 L64 × 64 × 6.4 to a 5456-H116 L76 × 76 × 6.4. AE kept its L76 × 76 × 6.4 section and changed from 5456-H116 to 2014-T6.
 
 <img src="{{ "/assets/images/pedestrian-truss-bridge/iteration-2-spreadsheet.png" | relative_url }}" style="background: #fff;" loading="lazy">
 
 ### Convergence
 
-Even with the added weight from a larger, strong EF member, inputting the new Ps returns the same member materials and section combinations, and thus the same truss weight:
+I used the updated member weights in iteration 3. The load on both trusses totaled 31.3416 kN. All ten material and section selections stayed the same.
 
+<img src="{{ "/assets/images/pedestrian-truss-bridge/convergence-spreadsheet.png" | relative_url }}" style="background: #fff;" loading="lazy">
+
+The 38 members in the two longitudinal trusses have a combined mass of **136.76 kg** and a weight of **1.3416 kN**. This total covers the truss members only.
+
+Under the combined pedestrian and member loads, D deflects **6.20 mm downward**, within the 25 mm limit. AE governs Euler buckling with a factor of safety of **2.046**. CD governs axial yield with a factor of safety of **6.85**.
+
+<img src="{{ "/assets/images/pedestrian-truss-bridge/thumbnail-scan.jpg" | relative_url }}" loading="lazy">
