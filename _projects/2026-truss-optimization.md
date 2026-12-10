@@ -45,7 +45,10 @@ Design a lightweight pedestrian bridge across a gorge to support pedestrians saf
 
 ## Member Force Derivations
 
-P<sub>A</sub>, P<sub>B</sub>, P<sub>C</sub>, and P<sub>D</sub> denote the downward joint loads on one truss. W is its total applied load, giving A<sub>y</sub> = W/2 by symmetry. Member-force magnitudes follow the directions shown in the FBDs.
+For the preliminary truss selection (Pratt design):
+<img src="{{ "/assets/images/pedestrian-truss-bridge/member-force-truss.png" | relative_url }}" loading="lazy">
+
+P<sub>A</sub>, P<sub>B</sub>, P<sub>C</sub>, and P<sub>D</sub> denote the downward joint loads on one truss. W is its total applied load, giving A<sub>y</sub> = W/2 by symmetry. Member-forces are in the directions shown in the FBDs.
 
 ### Joint A
 
