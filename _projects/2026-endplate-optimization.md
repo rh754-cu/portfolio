@@ -17,7 +17,7 @@ show_hero: false
 
 ## Overview:
 
-I am responsible for the analysis, optimization, design, and integration of wingtip devices for Cornell Design Build Fly’s 2027 competition aircraft. I first evaluated whether winglets or endplates would benefit the aircraft, then developed and optimized an endplate design that was manufactured and flight-tested on our first aircraft iteration.
+I am responsible for the analysis, optimization, design, and integration of wingtip devices for Cornell Design Build Fly’s 2027 competition aircraft. I first evaluated whether winglets or endplates would benefit the aircraft, then developed and optimized an endplate design that was manufactured and flight-tested on our first aircraft iteration, and CFD-evaluated to increase net wing lift by 11.4%.
 
 ## Concept:
 
