@@ -9,7 +9,7 @@ permalink: /cv/
 ## Education
 
 <h3 style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span>Cornell University</span><span style="margin-left:auto;">Ithaca, NY</span></h3>
-<div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span>GPA: 3.91 | <em>B.S. Mechanical Engineering</em></span><span style="margin-left:auto; white-space:nowrap;">May 2029 (Expected)</span></div>
+<div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span>GPA: 3.91 | <em>B.S. Mechanical Engineering</em></span><span style="margin-left:auto; white-space:nowrap;">Dec 2028 (Expected)</span></div>
 
 ---
 
