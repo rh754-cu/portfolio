@@ -38,21 +38,22 @@ permalink: /cv/
   <a href="{{ '/projects/' | relative_url }}">View projects</a>
 </div>
 
-### UAV Rebuild with GPS-Denied Navigation | Ongoing Independent Project
-<div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>SolidWorks, 3D Printing, Avionics, AI Model Training, GIS</em></span><span style="margin-left:auto;">Nov 2026 – Present</span></div>
+### Interceptor Drone Simulator | Independent Project
+<div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>Simulink, Guidance and Control, AI Model Training, NVIDIA Jetson Orin</em></span><span style="margin-left:auto;">Dec 2026 – Present</span></div>
 
-- Redesigned and rebuilt UAV as navigation test platform, integrating reused structural and electronic components into a simplified airframe configuration.
-- Designed and 3D-printed a fuselage integrating the motor, landing gear, digital camera, AI computer, and other avionics in a compact layout.
-- Developing a GPS-denied navigation approach using a local AI model on an NVIDIA Jetson Orin, camera imaging, and flight-controller sensor data.
+- Built a simulator to evaluate autonomous drone tracking and guidance using camera imagery and simulated flight controller sensor data.
+- Trained an image model on real and synthetic drone videos, achieving 94.4% recall on held-out Anti-UAV300 footage; tested inference speed on an NVIDIA Jetson Orin.
+- Developed a baseline proportional navigation guidance law in Simulink and iterated to improve tracking and reduce oscillation; simulated successful intercepts at ranges up to 250 m and against targets moving up to 20 m/s.
+- Analyzed a range of simulated scenarios; using simulation results to inform ongoing interceptor airframe design and electronics requirements.
 
 ### Autonomous Fixed-Wing UAV | Independent Project
-<div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>Fusion 360, Flow5, 3D printing</em></span><span style="margin-left:auto;">May 2026 – Aug 2026</span></div>
+<div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>Fusion 360, Flow5, 3D printing</em></span><span style="margin-left:auto;">May 2026 – Aug 2026, Nov 2026</span></div>
 
 - Designed, built, and flight-tested a 90-inch wingspan, 5.8-lb UAV for under $450.
-- Used potential flow simulation software Flow5 to compare airfoil and wing configurations, select wing incidence, assess winglet trade-offs, and estimate low-speed performance.
-- Compared cost, weight, and modeled flight performance to source airframe materials and electronic components.
-- Designed and 3D-printed seven custom components in Fusion 360, manufactured and assembled the airframe, and soldered electrical connections.
-- Integrated and calibrated servos with control surfaces. Configured flight controller; selected, configured, and tested separate FPV video and ExpressLRS control links.
+- Used Flow5 to compare and select airfoil and wing configurations; compared cost, weight, and modeled performance to source airframe materials and electronic components.
+- Designed and 3D-printed custom components, manufactured and assembled the airframe, and soldered electrical connections.
+- Integrated and calibrated servos with control surfaces; configured the flight controller and tested separate FPV video and ExpressLRS control links.
+- Redesigned and rebuilt the aircraft with a simplified airframe, reusing structural and electronic components and 3D-printing a new fuselage integrating the motor, landing gear, camera, and avionics.
 
 ---
 
@@ -69,7 +70,7 @@ permalink: /cv/
 ## Technical Skills
 
 **Computer-Aided Design (CAD):** SolidWorks, Fusion 360, AutoCAD  
-**Analysis:** MATLAB, CFD (ANSYS Fluent), potential-flow analysis (Flow5, XFLR5)  
+**Analysis:** MATLAB, Simulink, CFD (ANSYS Fluent), potential-flow analysis (Flow5, XFLR5)  
 **Manufacturing:** 3D printing, soldering, electronics integration, laser cutting, drill press
 
 ---

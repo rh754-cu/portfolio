@@ -1,9 +1,9 @@
 ---
 layout: project
-title: UAV Rebuild with GPS-Denied Navigation
-description: Ongoing Independent Project
+title: UAV Rebuild
+description: Independent Project
 sort_date: 2026-12-10
-project_date: "Nov 2026 - Present"
+project_date: "Nov 2026"
 technologies:
   - Solidworks
   - Flow5
@@ -26,9 +26,7 @@ show_hero: false
 
 ## Goal:
 
-Restore and improve my fixed-wing UAV to flight-ready, then use it as a platform to test autonomous navigation in GPS-denied conditions.
-
-I plan to use onboard NVIDIA Jetson Orin and a local AI model to identify discrete geographic features, such as road junctions, from camera images and cross-reference them with preloaded satellite imagery. Combine with prior position and velocity, inertial measurement unit data, and altitude data to determine aircraft position.
+Restore and improve my fixed-wing UAV to flight-ready.
 
 ## Airframe Rebuild:
 
@@ -59,23 +57,11 @@ I joined the two surviving outer wing sections with minor modifications to form 
 
 The rebuilt UAV retains most of the original electronics including the receiver, flight controller, servos, and powertrain, however I selected a new, lighter 3,300 mAh battery.
 
-The digital camera connects to the Jetson Orin, which can communicate with the flight controller by UART. The Jetson’s processing power is necessary to run an AI feature-identification model locally, and combined with data from the FC’s barometer, IMU, and prior position data, theoretically output an updated pair of position coordinates.
-
 <figure class="project-figure">
   <div class="project-figure-images">
     <div class="rebuild-electronics-pair">
       <div><img src="{{ "/assets/images/uav-rebuild/rebuild-4.png?v=2" | relative_url }}" alt="Rebuilt UAV electronics" loading="lazy"></div>
       <div><img src="{{ "/assets/images/uav-rebuild/rebuild-4.1.png?v=2" | relative_url }}" alt="Jetson and camera installation" loading="lazy"></div>
     </div>
-  </div>
-</figure>
-
-## Next Steps:
-
-Poor weather and high winds prevented me from testing the rebuilt airframe before returning to college at the end of my Thanksgiving break. In the meantime, I am developing navigation software and image-identification model, so I can test the navigation capabilities as well as the aircraft in late December.
-
-<figure class="project-figure">
-  <div class="project-figure-images">
-    <img src="{{ "/assets/images/uav-rebuild/rebuild-5.png" | relative_url }}" alt="Map showing identified geographic features for GPS-denied navigation" loading="lazy">
   </div>
 </figure>
