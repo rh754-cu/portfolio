@@ -42,7 +42,7 @@ permalink: /cv/
 <div style="display:flex; flex-wrap:wrap; column-gap:1rem; align-items:baseline;"><span><em>Simulink, Guidance and Control, AI Model Training, NVIDIA Jetson Orin</em></span><span style="margin-left:auto;">Dec 2026 – Present</span></div>
 
 - Built a simulator to evaluate autonomous drone tracking and guidance using camera imagery and simulated flight controller sensor data.
-- Trained an image model on real and synthetic drone videos, achieving 94.4% recall on held-out Anti-UAV300 footage; tested inference speed on an NVIDIA Jetson Orin.
+- Trained an image model on real and synthetic drone videos, achieving 94.4% recall on held-out Anti-UAV300 footage; measured inference speed of 60 FPS on an NVIDIA Jetson Orin.
 - Developed a baseline proportional navigation guidance law in Simulink and iterated to improve tracking and reduce oscillation; simulated successful intercepts at ranges up to 250 m and against targets moving up to 20 m/s.
 - Analyzed a range of simulated scenarios; using simulation results to inform ongoing interceptor airframe design and electronics requirements.
 
